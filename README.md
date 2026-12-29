@@ -1,12 +1,24 @@
-# Awesome Digital Rights [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Digital Rights
 
-[![DOI](https://zenodo.org/badge/1010384788.svg)](https://doi.org/10.5281/zenodo.19673272) <br />
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010384788.svg)](https://doi.org/10.5281/zenodo.19673272)
+
+## Table of Contents
+
+- [General Resources](#general-resources)
+- [Organizations & Advocacy](#organizations-advocacy)
+- [Legal & Policy Resources](#legal-policy-resources)
+- [Access to Information](#access-to-information)
+- [Freedom of Expression](#freedom-of-expression)
+- [Surveillance & Censorship](#surveillance-censorship)
+- [Internet Governance](#internet-governance)
+- [Privacy & Security Tools](#privacy-security-tools)
+- [Guides & Learning](#guides-learning)
+- [Reports & Research](#reports-research)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
@@ -15,20 +27,6 @@
 Digital rights are human rights in the digital age. This list is intended for activists, developers, researchers, policymakers, and anyone who values digital freedom and online civil liberties.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [General Resources](#general-resources)
-- [Organizations & Advocacy](#organizations--advocacy)
-- [Legal & Policy Resources](#legal--policy-resources)
-- [Access to Information](#access-to-information)
-- [Freedom of Expression](#freedom-of-expression)
-- [Surveillance & Censorship](#surveillance--censorship)
-- [Internet Governance](#internet-governance)
-- [Privacy & Security Tools](#privacy--security-tools)
-- [Guides & Learning](#guides--learning)
-- [Reports & Research](#reports--research)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## General Resources
 
