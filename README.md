@@ -93,10 +93,10 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome Privacy](https://github.com/awelist/awesome-privacy)** – Tools and resources to maintain online privacy.
-- **[Awesome Internet Freedom](https://github.com/awelist/awesome-internet-freedom)** – Platforms and projects for internet access and resistance to censorship.
-- **[Awesome Open Governance](https://github.com/awelist/awesome-open-governance)** – Tools and APIs for civic transparency and accountability.
-- **[Awesome Human Rights](https://github.com/awelist/awesome-human-rights)** – Resources for promoting and defending human rights globally.
+- [Awesome Privacy](https://github.com/awelist/awesome-privacy) – Tools and resources to maintain online privacy.
+- [Awesome Internet Freedom](https://github.com/awelist/awesome-internet-freedom) – Platforms and projects for internet access and resistance to censorship.
+- [Awesome Open Governance](https://github.com/awelist/awesome-open-governance) – Tools and APIs for civic transparency and accountability.
+- [Awesome Human Rights](https://github.com/awelist/awesome-human-rights) – Resources for promoting and defending human rights globally.
 
 ## Contribute
 
